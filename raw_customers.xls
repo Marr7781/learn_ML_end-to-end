@@ -1,0 +1,21 @@
+customer_id,monthly_charge,plan_tier,region,payment_method,tenure_months,days_since_last_login,updated_at,churn,churn_reason,cancellation_date
+CUST-001,"Rp 150.000"," Pro ",Jakarta,credit_card,14,2,2026-10-01 08:15:00,0,,
+CUST-001,"Rp 150.000","pro",Jakarta,credit_card,14,1,2026-11-15 14:30:00,0,,
+CUST-002,450000,Enterprise,Bandung,bank_transfer,36,0,2026-11-10 09:00:00,0,,
+CUST-003,gratis,"Trial ",Surabaya,e-wallet,1,,2026-11-12 11:20:00,1,Terlalu mahal setelah masa percobaan,2026-11-12
+CUST-004,"Rp 150.000",PRO,,credit_card,-2,15,2026-11-14 16:45:00,1,Pindah ke kompetitor,2026-11-14
+CUST-005,150000,"pro plan",Jakarta,E-Wallet,8,45,2026-11-05 10:10:00,1,Jarang digunakan,2026-11-05
+CUST-005,150000,"pro plan",Jakarta,E-Wallet,8,45,2026-11-05 10:10:00,1,Jarang digunakan,2026-11-05
+CUST-006,"Rp 450.000",ent,Medan,Bank_Transfer,24,3,2026-11-16 19:05:00,0,,
+CUST-007,"",Free Trial,Jakarta,e-wallet,0,,2026-11-17 07:50:00,0,,
+CUST-008,150000,pro,Bandung,,12,4,2026-11-18 12:00:00,0,,
+CUST-009,"Rp 150.000"," Pro",Surabaya,credit_card,480,60,2026-11-11 13:25:00,1,Masalah teknis berulang,2026-11-11
+CUST-010,free,trial,Yogyakarta,e-wallet,2,10,2026-11-19 15:40:00,0,,
+CUST-011,"Rp 450.000",ENTERPRISE,Jakarta,credit_card,18,1,2026-11-20 08:00:00,0,,
+CUST-012,150000,pro,Medan,bank_transfer,6,,2026-11-13 17:15:00,1,Fitur kurang lengkap,2026-11-13
+CUST-013,"Rp 150.000",pro,Bandung,CREDIT_CARD,9,7,2026-11-14 09:30:00,0,,
+CUST-014,450000," Enterprise ",Surabaya,bank_transfer,30,2,2026-11-19 20:10:00,0,,
+CUST-015,invalid_val,pro,Jakarta,e-wallet,5,28,2026-11-15 11:00:00,1,Layanan pelanggan lambat,2026-11-15
+CUST-016,"Rp 150.000",pro,,e-wallet,11,5,2026-11-18 14:00:00,0,,
+CUST-017,150000,"PRO ",Yogyakarta,credit_card,3,90,2026-11-09 16:20:00,1,Tidak sesuai kebutuhan,2026-11-09
+CUST-018,"Rp 450.000",Enterprise,Jakarta,bank_transfer,42,0,2026-11-20 10:45:00,0,,
